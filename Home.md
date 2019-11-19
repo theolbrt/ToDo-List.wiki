@@ -5,3 +5,41 @@ Nous allons donc comparer, ici, la performance entre deux applications, notre ap
 Analyse avec GTMetrix :
 -	Application concurrente :
 
+ ///////////////
+
+On peut voir sur cette capture provenant d’un test de performance a l’aide de l’outil GTMetrix, que la page met un certain temps a ce charger ( 4.4s ) ce qui reste un temps assez élevé. Ce temps peut être du au nombre élevé de requête envoyé au serveur ( 64 requêtes ) et notamment a la pub qui doit se charger sur la page.
+
+-	Notre application :
+
+///////////////
+
+On peut voir ici que contrairement a l’application concurrente, la page est assez rapide a se charger ( 1s ), ce qui représente plus de 4 fois moins de temps que l’application concurrente.
+Le nombre de requête y est aussi beaucoup moins importante ainsi que le poids totale de la page.
+
+Analyse avec DareBoost :
+
+-	Application concurrente :
+
+/////
+//////
+
+On peut retrouver ici, d’avantage d’information sur la performance de l’application concurrente. On peut notement voir que le serveur met un certain temps a repondre (0.53s).
+De plus, on peut voir qu’un grand nombre de requetes ( 44% ) sont liée au chargement des différentes images de l’application.
+
+-	Notre application :
+
+///////////
+////////
+
+Sur cette analyse, on remarque que notre application comporte moins de problèmes et des temps de chargement plus rapide que pour l’application concurrente.
+
+
+-	Quelques graphes :
+
+
+//
+///
+///
+
+
+
