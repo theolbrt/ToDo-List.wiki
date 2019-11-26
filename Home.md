@@ -5,7 +5,7 @@ Nous allons donc comparer, ici, la performance entre deux applications, notre ap
 Analyse avec GTMetrix :
 -	Application concurrente :
 
- ///////////////
+![](img/Capture1.PNG)
 
 On peut voir sur cette capture provenant d’un test de performance a l’aide de l’outil GTMetrix, que la page met un certain temps a ce charger ( 4.4s ) ce qui reste un temps assez élevé. Ce temps peut être du au nombre élevé de requête envoyé au serveur ( 64 requêtes ) et notamment a la pub qui doit se charger sur la page.
 
@@ -36,10 +36,6 @@ Sur cette analyse, on remarque que notre application comporte moins de problème
 
 -	Quelques graphes :
 
-
-//
-///
-///
-
+![](img/Captu5re.PNG)
 
 
