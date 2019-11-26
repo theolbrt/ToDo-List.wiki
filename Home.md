@@ -13,7 +13,8 @@ On peut voir sur cette capture provenant d’un test de performance a l’aide d
 
 -	Notre application :
 
-///////////////
+![](https://github.com/theolbrt/ToDo-List/blob/master/img/Capture2.PNG)
+
 
 On peut voir ici que contrairement a l’application concurrente, la page est assez rapide a se charger ( 1s ), ce qui représente plus de 4 fois moins de temps que l’application concurrente.
 Le nombre de requête y est aussi beaucoup moins importante ainsi que le poids totale de la page.
@@ -22,22 +23,23 @@ Analyse avec DareBoost :
 
 -	Application concurrente :
 
-/////
-//////
+![](https://github.com/theolbrt/ToDo-List/blob/master/img/Capture3.PNG)
+
 
 On peut retrouver ici, d’avantage d’information sur la performance de l’application concurrente. On peut notement voir que le serveur met un certain temps a repondre (0.53s).
 De plus, on peut voir qu’un grand nombre de requetes ( 44% ) sont liée au chargement des différentes images de l’application.
 
 -	Notre application :
 
-///////////
-////////
+![](https://github.com/theolbrt/ToDo-List/blob/master/img/Capture4.PNG)
+
 
 Sur cette analyse, on remarque que notre application comporte moins de problèmes et des temps de chargement plus rapide que pour l’application concurrente.
 
 
 -	Quelques graphes :
 
-![](img/Captu5re.PNG)
+![](https://github.com/theolbrt/ToDo-List/blob/master/img/Captu5re.PNG)
+
 
 
