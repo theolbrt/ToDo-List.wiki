@@ -41,9 +41,11 @@ Sur cette analyse, on remarque que notre application comporte moins de problème
 
 ![](https://github.com/theolbrt/ToDo-List/blob/master/img/Captu5re.PNG)
 
-| Titre 1       |    Notre application    |   Application concurente |          |
+|        |    Notre application    |   Application concurente |          |
 | :------------ | :------------- | :------------- |:-----------|
 | Poid       |     0.98Mb|        13.8Kb|     - Notre application est beaucoup plus legère que l’application concurrente, elle met donc moins de temps a se charger.       |
 | Nombres de requetes     |  64    |  13 |  - L’application concurrente envoie un nombre important de requete, ce qui ralentit le chargement, il y’a en effet beaucoup de requetes liées aux images et aux fichiers javascript. Il serait possible de diminuer le nombres de requete en utilisant des sprites CSS et pour les images. |
 | Temps de chargement|     4.4s|       1s|  -  Au vue du temps de réponse du serveur de l’application concurente , un changement du serveur de ce denier pourrait etre effectuer afin d’améliorer le temps de chargement de l’application.  |
+|W3C Validator|- 14 erreurs - 10 warning | - 1 erreurs - 1 warning| - Il est important pour une application que le code HTML sois valide, d’une part pour eviter les bugs d’affichage et d’autre part pour le referencement. En effet on peut voir que dans l’application concurrente, beaucoup d’attributs « alt » sont absente, ces attributs sont pourtant utile pour etre vu par les robots de moteur de recherche. -  On peut voir de plus, dans les détails de l’application concurente qu’il y’a des duplications d’ID, ce qui peut poser des soucis pour le bon fonctionnement de l’application. |
+
 
