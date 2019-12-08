@@ -47,5 +47,5 @@ Sur cette analyse, on remarque que notre application comporte moins de problème
 | Nombres de requetes     |  64    |  13 |  - L’application concurrente envoie un nombre important de requete, ce qui ralentit le chargement, il y’a en effet beaucoup de requetes liées aux images et aux fichiers javascript.
 Il serait possible de diminuer le nombres de requete en utilisant des sprites CSS et pour les images.
     |
-| Gauche        |     Centre      |         Droite |
+| Temps de chargement|     4.4s|       1s|  -  Au vue du temps de réponse du serveur de l’application concurente , un changement du serveur de ce denier pourrait etre effectuer afin d’améliorer le temps de chargement de l’application.  |
 
