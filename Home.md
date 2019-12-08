@@ -41,9 +41,9 @@ Sur cette analyse, on remarque que notre application comporte moins de problème
 
 ![](https://github.com/theolbrt/ToDo-List/blob/master/img/Captu5re.PNG)
 
-| Titre 1       |    Notre application    |   Application concurente |
-| :------------ | :-------------: | -------------: |
-| Colonne       |     Colonne     |        Colonne |
+| Titre 1       |    Notre application    |   Application concurente |          |
+| :------------ | :-------------: | -------------: |            |
+| Poid       |     0.98Mb|        13.8Kb|     - Notre application est beaucoup plus legère que l’application concurrente, elle met donc moins de temps a se charger.       |
 | Alignée à     |   Alignée au    |      Alignée à |
 | Gauche        |     Centre      |         Droite |
 
