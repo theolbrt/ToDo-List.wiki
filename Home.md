@@ -42,8 +42,10 @@ Sur cette analyse, on remarque que notre application comporte moins de problème
 ![](https://github.com/theolbrt/ToDo-List/blob/master/img/Captu5re.PNG)
 
 | Titre 1       |    Notre application    |   Application concurente |          |
-| :------------ | :-------------: | -------------: |:-----------|
+| :------------ | :------------- | :------------- |:-----------|
 | Poid       |     0.98Mb|        13.8Kb|     - Notre application est beaucoup plus legère que l’application concurrente, elle met donc moins de temps a se charger.       |
-| Alignée à     |   Alignée au    |      Alignée à |
+| Nombres de requetes     |  64    |  13 |  - L’application concurrente envoie un nombre important de requete, ce qui ralentit le chargement, il y’a en effet beaucoup de requetes liées aux images et aux fichiers javascript.
+Il serait possible de diminuer le nombres de requete en utilisant des sprites CSS et pour les images.
+    |
 | Gauche        |     Centre      |         Droite |
 
